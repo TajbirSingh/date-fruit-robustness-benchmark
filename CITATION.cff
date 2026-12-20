@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these folds, predictions or code, please cite the paper below."
+title: "Clean accuracy is saturated, robustness is not: code, folds and out-of-fold predictions"
+authors:
+  - family-names: "Singh"
+    given-names: "Tajbir"
+    orcid: "https://orcid.org/0009-0009-6750-8187"
+    affiliation: "Guru Nanak Dev University"
+  - family-names: "Kaur"
+    given-names: "Satinder"
+    orcid: "https://orcid.org/0000-0002-8359-3619"
+    affiliation: "Guru Nanak Dev University"
+version: 1.1.0
+license: MIT
+repository-code: "https://github.com/TajbirSingh/date-fruit-robustness-benchmark"
+preferred-citation:
+  type: article
+  title: "Clean accuracy is saturated, robustness is not: a re-evaluation of deep learning models for date-fruit cultivar recognition"
+  authors:
+    - family-names: "Singh"
+      given-names: "Tajbir"
+    - family-names: "Kaur"
+      given-names: "Satinder"
+  status: submitted
