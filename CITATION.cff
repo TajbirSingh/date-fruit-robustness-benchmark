@@ -10,7 +10,7 @@ authors:
     given-names: "Satinder"
     orcid: "https://orcid.org/0000-0002-8359-3619"
     affiliation: "Guru Nanak Dev University"
-version: 1.1.0
+version: 1.4.0
 license: MIT
 repository-code: "https://github.com/TajbirSingh/date-fruit-robustness-benchmark"
 preferred-citation:

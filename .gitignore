@@ -1,9 +1,4 @@
-venv/
-.venv/
 __pycache__/
 *.pyc
-cache*/
-runs/
-*.pt
-*.pth
-*.npy
+cache_eval/
+weights/

@@ -91,3 +91,23 @@ The images belong to the dataset's authors and are subject to its own licence on
 ## Citation
 
 See `CITATION.cff`. Please cite the paper and the dataset (Alhamdan and Howe, 2021).
+
+## Independent external test (SODA photographs)
+
+`external/` holds the independent test of Section 4.9 / 5.5 of the paper:
+
+| Path | Contents |
+|---|---|
+| `external/manifest_external.csv` | The 242 SODA photographs used (single whole fruits of 7 shared cultivars): SODA path, label used here, subset (primary = identical cultivar names), fruit group for the cluster bootstrap, and the fruit-centred crop box. |
+| `external/results/<run>/ext_s0_f*.npz` | Class probabilities of each of the 5 fold models on the full photographs (8 models). |
+| `external/results/<run>/crop_s0_f*.npz` | The same for the fruit-centred crops (ConvNeXt-T and the two reference configurations). |
+| `external/external_stats.py` | Reproduces Table 10, the rank correlations, the paired differences and Fig. 8. |
+| `external/scripts/` | Fruit segmentation (rembg / U²-Net) and the crop to the training scale. |
+
+The photographs themselves are not redistributed here: download SODA (Bati & Kurdi, 2026, CC BY 4.0,
+https://huggingface.co/datasets/gfbati/soda) and use `original_path` in the manifest. To test saved fold models on
+another photo set, train with `--save-weights` and run `eval_external.py` with a manifest (`path,label,source`).
+
+```bash
+python external/external_stats.py
+```
